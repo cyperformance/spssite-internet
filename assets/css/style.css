@@ -737,3 +737,10 @@ h1, h2, h3, .titre {
 .galerie .certificats figcaption { position: absolute; left: 12px; bottom: 12px; background: var(--vert); color: var(--blanc); padding: 6px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
 @media (max-width: 860px) { .galerie .certificats img { aspect-ratio: 4 / 3; } }
 .galerie-sucre .animateurs img { object-position: 50% 75%; }
+.certificat-bloc { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; margin-top: 56px; padding: 32px; background: var(--blanc); border-radius: 18px; box-shadow: 0 10px 30px rgba(0,0,0,.08); }
+.certificat-visuel { margin: 0; }
+.certificat-visuel img { width: 100%; height: auto; border-radius: 10px; box-shadow: 0 6px 20px rgba(0,0,0,.15); }
+.certificat-texte h3 { margin: 12px 0 14px; }
+.certificat-texte p { margin: 0 0 14px; }
+.certificat-texte .partenaire { padding-left: 14px; border-left: 4px solid var(--vert); }
+@media (max-width: 860px) { .certificat-bloc { grid-template-columns: 1fr; gap: 24px; padding: 18px; margin-top: 36px; } }
