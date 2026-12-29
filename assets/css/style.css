@@ -725,3 +725,10 @@ h1, h2, h3, .titre {
 .galerie .animateurs figcaption { position: absolute; left: 12px; right: 12px; bottom: 12px; margin: 0; background: var(--blanc); color: var(--noir); padding: 8px 12px; border-radius: 999px; font-size: 0.9rem; }
 @media (max-width: 860px) { .galerie .animateurs { grid-row: auto; } .galerie .animateurs img { aspect-ratio: 1 / 1; } }
 .galerie .animateurs img { object-position: 30% 30%; }
+.galerie-paysage { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.galerie-paysage img { aspect-ratio: 4 / 3; }
+.galerie-paysage .large { grid-column: 1 / -1; }
+.galerie-paysage .large img { aspect-ratio: 16 / 9; }
+.anime-par { margin-top: 22px !important; padding-top: 14px; border-top: 2px solid var(--noir); color: var(--noir) !important; }
+.anime-par::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--vert); margin-right: 8px; }
+@media (max-width: 860px) { .galerie-paysage { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
