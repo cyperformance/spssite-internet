@@ -716,3 +716,12 @@ h1, h2, h3, .titre {
   .couloir, .couloir:first-child { border: 0; border-top: 0; }
   .couloir-num { font-size: 2.8rem; }
 }
+.animateurs { margin: 28px 0 0; }
+.animateurs img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 14px; }
+.animateurs figcaption { margin-top: 10px; font-size: 0.95rem; color: var(--gris); }
+.animateurs figcaption::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--vert); margin-right: 8px; }
+.galerie .animateurs { grid-column: span 2; grid-row: span 2; margin: 0; position: relative; }
+.galerie .animateurs img { height: 100%; aspect-ratio: auto; }
+.galerie .animateurs figcaption { position: absolute; left: 12px; right: 12px; bottom: 12px; margin: 0; background: var(--blanc); color: var(--noir); padding: 8px 12px; border-radius: 999px; font-size: 0.9rem; }
+@media (max-width: 860px) { .galerie .animateurs { grid-row: auto; } .galerie .animateurs img { aspect-ratio: 1 / 1; } }
+.galerie .animateurs img { object-position: 30% 30%; }
