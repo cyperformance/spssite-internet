@@ -687,3 +687,18 @@ h1, h2, h3, .titre {
 .etapes li { display: block; position: relative; padding-left: 52px; min-height: 36px; }
 .etapes li::before { position: absolute; left: 0; top: -4px; }
 .etapes strong { display: block; margin-bottom: 4px; }
+
+/* Retour de terrain */
+.terrain-retour { border-bottom: 2px solid var(--noir); }
+.retour-grille { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.6fr); gap: 32px 56px; align-items: start; }
+.retour-texte p { color: var(--gris); max-width: 46ch; }
+.retour-texte p + p { margin-top: 16px; }
+.retour-texte strong { color: var(--noir); }
+.galerie { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.galerie figure { margin: 0; }
+.galerie img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 14px; }
+.jalon a { color: var(--vert-fonce); font-weight: 700; }
+@media (max-width: 860px) {
+  .retour-grille { grid-template-columns: 1fr; }
+  .galerie { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
