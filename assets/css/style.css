@@ -702,3 +702,17 @@ h1, h2, h3, .titre {
   .retour-grille { grid-template-columns: 1fr; }
   .galerie { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* L'esprit SPS : cartes blanches sur fond vert sapin (2026-12) */
+.couloirs { gap: 20px; border: 0; }
+.couloir, .couloir:last-child { background: var(--blanc); color: var(--noir); border: 0; border-radius: 18px; padding: 32px 30px 36px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25); }
+.couloir-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.couloir-num { color: var(--vert); -webkit-text-stroke: 0; font-size: 3.6rem; }
+.couloir .icone { background: var(--vert); margin: 0; width: 60px; height: 60px; }
+.couloir h3 { color: var(--noir); margin: 22px 0 12px; padding-bottom: 12px; border-bottom: 4px solid var(--vert); display: inline-block; }
+.couloir p { color: #2E3A33; font-size: 1.05rem; line-height: 1.6; }
+@media (max-width: 760px) {
+  .couloirs { border: 0; gap: 14px; }
+  .couloir, .couloir:first-child { border: 0; border-top: 0; }
+  .couloir-num { font-size: 2.8rem; }
+}
