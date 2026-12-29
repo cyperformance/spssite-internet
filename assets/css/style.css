@@ -732,3 +732,8 @@ h1, h2, h3, .titre {
 .anime-par { margin-top: 22px !important; padding-top: 14px; border-top: 2px solid var(--noir); color: var(--noir) !important; }
 .anime-par::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--vert); margin-right: 8px; }
 @media (max-width: 860px) { .galerie-paysage { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.galerie .certificats { grid-column: span 2; position: relative; }
+.galerie .certificats img { height: 100%; aspect-ratio: auto; }
+.galerie .certificats figcaption { position: absolute; left: 12px; bottom: 12px; background: var(--vert); color: var(--blanc); padding: 6px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+@media (max-width: 860px) { .galerie .certificats img { aspect-ratio: 4 / 3; } }
+.galerie-sucre .animateurs img { object-position: 50% 75%; }
